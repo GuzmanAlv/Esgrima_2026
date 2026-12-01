@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193e35">
+  <title>Esgrima Bíblica · Sala de práctica</title>
+  <meta name="description" content="Practica las preguntas de 1 y 2 Corintios con tarjetas de memoria para la competencia de Esgrima Bíblica 2026.">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="preguntas.js"></script>
+  <script defer src="practica.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap bar">
+    <div class="brand"><span class="brand-mark" data-icon="book"></span><span>Esgrima <i>Bíblica</i></span></div>
+    <span class="season">Temporada 2026</span>
+    <button class="help" id="help"><span data-icon="help"></span><span>Cómo practicar</span></button>
+  </div></header>
+  <main class="wrap">
+    <div class="intro"><div><div class="eyebrow"><span class="gold-line"></span> ENTRENAMIENTO BÍBLICO</div>
+      <h1>Sala de práctica</h1><p>Reconoce la pista y recita en voz alta antes de revelar la respuesta.</p></div>
+      <div class="volume"><span data-icon="books"></span>1 y 2 Corintios</div>
+    </div>
+    <div class="workspace">
+      <aside class="library" aria-label="Elegir categoría">
+        <div class="library-heading"><h2>Categorías</h2><span data-icon="sliders"></span></div>
+        <nav id="categories" aria-label="Categorías de preguntas"></nav>
+        <select id="mobile-category" aria-label="Categoría de práctica"></select>
+      </aside>
+      <section class="study" aria-label="Ronda de práctica">
+        <div class="session-head"><div class="session-title"><span data-icon="cards"></span><h2 id="round-name">Práctica mixta</h2></div>
+          <span class="shuffle"><span data-icon="shuffle"></span>Orden aleatorio</span></div>
+        <article id="card" class="card">
+          <div class="card-border" aria-hidden="true"></div><img class="temple" src="corinto.webp" alt="">
+          <div class="face-top"><span id="category-label" class="tag"></span><span id="face-label"></span></div>
+          <div id="content" class="content" aria-live="polite" aria-atomic="true"></div>
+          <div class="card-foot"><span class="ornament" aria-hidden="true">✦</span><span>ESGRIMA BÍBLICA</span></div>
+        </article>
+        <div class="actions"><button id="previous" type="button" disabled>Anterior</button><button id="action" class="primary"></button><span class="shortcut"><kbd>Espacio</kbd><span id="shortcut-label"></span></span></div>
+        <div class="progressbox"><div class="progress-head"><label for="progress">Progreso de la ronda</label><span id="progress-count"></span></div>
+          <progress id="progress" max="1" value="0"></progress>
+          <div class="progress-foot"><span id="round-status"></span><button id="restart"><span data-icon="reset"></span>Reiniciar ronda</button></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog id="dialog"><div class="dialog-top"><span class="dialog-mark" data-icon="book"></span><button id="close-dialog" aria-label="Cerrar" data-icon="close"></button></div>
+    <h2 id="dialog-title"></h2><div id="dialog-body"></div><div id="dialog-actions"></div>
+  </dialog>
+</body></html>
