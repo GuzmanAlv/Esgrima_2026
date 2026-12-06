@@ -2,7 +2,7 @@ const PREGUNTAS = [
   {
     "id": "1-2",
     "category": "general",
-    "cue": "¿A causa de",
+    "cue": "¿A causa",
     "question": "¿A causa de quién fue creada la mujer?",
     "answer": "Del hombre (1 Co. 11:9)."
   },
@@ -72,7 +72,7 @@ const PREGUNTAS = [
   {
     "id": "1-12",
     "category": "general",
-    "cue": "¿Cuál era la",
+    "cue": "¿Cuál",
     "question": "¿Cuál era la opinión de Pablo acerca de la mujer cuyo esposo muere?",
     "answer": "Que ella será más feliz si no se casa (1 Co. 7:40)."
   },
@@ -86,8 +86,8 @@ const PREGUNTAS = [
   {
     "id": "1-14",
     "category": "general",
-    "cue": "¿Cuándo resucitó",
-    "question": "¿Cuándo resucitó Cristo?",
+    "cue": "Según las Escrituras",
+    "question": "Según las Escrituras: ¿A los cuántos días resucitó Cristo?",
     "answer": "Al tercer día (1 Co. 15:4)."
   },
   {
@@ -121,7 +121,7 @@ const PREGUNTAS = [
   {
     "id": "1-19",
     "category": "general",
-    "cue": "¿Cuántos años",
+    "cue": "¿Cuántos",
     "question": "¿Cuántos años hacía que un seguidor de Cristo fue llevado al tercer cielo?",
     "answer": "Hacía 14 años (2 Co. 12:2)."
   },
@@ -135,7 +135,7 @@ const PREGUNTAS = [
   {
     "id": "1-21",
     "category": "general",
-    "cue": "¿De qué se preocupa",
+    "cue": "¿De qué se",
     "question": "¿De qué se preocupa el soltero?",
     "answer": "De las cosas del Señor y de cómo agradarlo"
   },
@@ -177,14 +177,14 @@ const PREGUNTAS = [
   {
     "id": "1-27",
     "category": "general",
-    "cue": "¿Delante de quiénes",
+    "cue": "¿Delante",
     "question": "¿Delante de quiénes procuramos hacer lo correcto?",
     "answer": "No sólo delante del Señor sino también delante de los demás (2 Co. 8:21)."
   },
   {
     "id": "1-28",
     "category": "general",
-    "cue": "¿En dónde se",
+    "cue": "¿En dónde",
     "question": "¿En dónde se quedaría Pablo hasta Pentecostés?",
     "answer": "En Éfeso (1 Co. 16:8)."
   },
@@ -198,7 +198,7 @@ const PREGUNTAS = [
   {
     "id": "1-30",
     "category": "general",
-    "cue": "¿En qué no se",
+    "cue": "¿En qué no",
     "question": "¿En qué no se deleita el amor?",
     "answer": "En la maldad (1 Co. 13:6)."
   },
@@ -212,7 +212,7 @@ const PREGUNTAS = [
   {
     "id": "1-32",
     "category": "general",
-    "cue": "¿Para quiénes no",
+    "cue": "¿Para quiénes",
     "question": "¿Para quiénes no se dice que encuentren alivio mientras ustedes sufren escasez?",
     "answer": "Para otros (2 Co. 8:13)"
   },
@@ -240,7 +240,7 @@ const PREGUNTAS = [
   {
     "id": "1-36",
     "category": "general",
-    "cue": "¿Por qué era",
+    "cue": "¿Por qué",
     "question": "¿Por qué era que los corintios aguantaban de buena gana a los insensatos?",
     "answer": "Porque ellos eran tan sensatos (2 Co. 11:19)."
   },
@@ -254,14 +254,14 @@ const PREGUNTAS = [
   {
     "id": "1-38",
     "category": "general",
-    "cue": "¿Quién ha dado",
+    "cue": "¿Quién ha",
     "question": "¿Quién ha dado el crecimiento?",
     "answer": "Dios. (1 Corintios 3:6)"
   },
   {
     "id": "1-39",
     "category": "general",
-    "cue": "¿Quién juzga a los",
+    "cue": "¿Quién juzga a",
     "question": "¿Quién juzga a los de afuera?",
     "answer": "Dios. (1 Corintios 5:13)"
   },
@@ -303,7 +303,7 @@ const PREGUNTAS = [
   {
     "id": "1-45",
     "category": "general",
-    "cue": "¿Quiénes no heredaran",
+    "cue": "¿Quiénes no",
     "question": "¿Quiénes no heredaran el reino de DIOS?",
     "answer": "Los injustos, los inmorales sexuales, los idólatras, los adúlteros, los sodomitas, los homosexuales, los ladrones, los avaros, los borrachos, los calumniadores, los estafadores (1co 6:9-10)"
   },
@@ -331,14 +331,14 @@ const PREGUNTAS = [
   {
     "id": "1-49",
     "category": "general",
-    "cue": "¿Qué había destinado",
+    "cue": "¿Qué había",
     "question": "¿Qué había destinado Dios para nuestra gloria desde la eternidad?",
     "answer": "La sabiduría de Dios, una sabiduría que ha estado escondida. (1 Corintios 2:7)"
   },
   {
     "id": "1-50",
     "category": "general",
-    "cue": "¿Qué dijo Pablo que eran los corintios",
+    "cue": "¿Qué dijo Pablo que eran los",
     "question": "¿Qué dijo Pablo que eran los corintios por tener celos y contiendas?",
     "answer": "Inmaduros. (1 Corintios 3:3)"
   },
@@ -366,7 +366,7 @@ const PREGUNTAS = [
   {
     "id": "1-54",
     "category": "general",
-    "cue": "¿Qué es la sabiduría",
+    "cue": "¿Qué es la",
     "question": "¿Qué es la sabiduría de este mundo para Dios?",
     "answer": "Locura. (1 Corintios 3:19)"
   },
@@ -401,28 +401,28 @@ const PREGUNTAS = [
   {
     "id": "2-5",
     "category": "general",
-    "cue": "¿Qué dijo Pablo que no heredarán",
+    "cue": "¿Qué dijo Pablo que no",
     "question": "¿Qué dijo Pablo que no heredarán los injustos?",
     "answer": "El reino de Dios. (1 Corintios 6:9)"
   },
   {
     "id": "2-6",
     "category": "general",
-    "cue": "¿Qué es el cuerpo",
+    "cue": "¿Qué es el",
     "question": "¿Qué es el cuerpo del creyente?",
     "answer": "Templo del Espíritu Santo. (1 Corintios 6:19)"
   },
   {
     "id": "2-7",
     "category": "general",
-    "cue": "¿Qué recomendó Pablo",
+    "cue": "¿Qué recomendó",
     "question": "¿Qué recomendó Pablo en vista de tanta inmoralidad?",
     "answer": "cada hombre debe tener su propia esposa y cada mujer su propio esposo. (1 Corintios 7:2)"
   },
   {
     "id": "2-8",
     "category": "general",
-    "cue": "¿Qué tiene cada",
+    "cue": "¿Qué tiene",
     "question": "¿Qué tiene cada uno de parte de Dios?",
     "answer": "Su propio don. (1 Corintios 7:7)"
   },
@@ -443,28 +443,28 @@ const PREGUNTAS = [
   {
     "id": "2-11",
     "category": "general",
-    "cue": "¿Qué parecen los miembros",
+    "cue": "¿Qué parecen",
     "question": "¿Qué parecen los miembros que son indispensables?",
     "answer": "Débiles (1 Co. 12:22)."
   },
   {
     "id": "2-12",
     "category": "general",
-    "cue": "¿Qué es Pablo si hablase",
+    "cue": "¿Qué es Pablo",
     "question": "¿Qué es Pablo si hablase lenguas humanas y angelicales, pero no tiene amor?",
     "answer": "No es más que un metal que resuena o un platillo que hace ruido (1 Co. 13:1)."
   },
   {
     "id": "2-13",
     "category": "general",
-    "cue": "¿Qué lo soporta",
+    "cue": "¿Qué lo",
     "question": "¿Qué lo soporta todo?",
     "answer": "El amor (1 Co. 13:7)."
   },
   {
     "id": "2-14",
     "category": "general",
-    "cue": "¿Qué todo lo",
+    "cue": "¿Qué todo",
     "question": "¿Qué todo lo cree?",
     "answer": "El amor (1 Co. 13:7)."
   },
@@ -478,7 +478,7 @@ const PREGUNTAS = [
   {
     "id": "2-16",
     "category": "general",
-    "cue": "¿Qué prefiere emplear",
+    "cue": "¿Qué prefiere",
     "question": "¿Qué prefiere emplear Pablo en la iglesia en lugar de diez mil palabras en lenguas?",
     "answer": "Cinco palabras comprensibles, que le sirvan para instruir a los demás (1 Co. 14:19)."
   },
@@ -499,70 +499,70 @@ const PREGUNTAS = [
   {
     "id": "2-19",
     "category": "general",
-    "cue": "¿Qué tenemos por",
+    "cue": "¿Qué tenemos",
     "question": "¿Qué tenemos por la misericordia de Dios?",
     "answer": "Este ministerio (2 Co. 4:1)."
   },
   {
     "id": "2-20",
     "category": "general",
-    "cue": "¿Qué hace la gracia",
+    "cue": "¿Qué hace",
     "question": "¿Qué hace la gracia que está alcanzando a más y más personas?",
     "answer": "Hace abundar la acción de gracias para la gloria de Dios (2 Co. 4:15)."
   },
   {
     "id": "2-21",
     "category": "general",
-    "cue": "¿Qué será absorbido",
+    "cue": "¿Qué será",
     "question": "¿Qué será absorbido por la vida?",
     "answer": "Lo mortal (2 Co. 5:4)."
   },
   {
     "id": "2-22",
     "category": "general",
-    "cue": "¿Qué fue lo que les",
+    "cue": "¿Qué fue",
     "question": "¿Qué fue lo que les alegró muchísimo?",
     "answer": "Ver lo feliz que estaba Tito debido a que los corintios fortalecieron su espíritu (2 Co. 7:13)."
   },
   {
     "id": "2-23",
     "category": "general",
-    "cue": "¿Qué quería evitar",
+    "cue": "¿Qué quería",
     "question": "¿Qué quería evitar Pablo?",
     "answer": "Cualquier crítica sobre la forma en que se administraba ese generoso donativo (2 Co. 8:20)."
   },
   {
     "id": "2-24",
     "category": "general",
-    "cue": "¿Qué no quería Pablo",
+    "cue": "¿Qué no",
     "question": "¿Qué no quería Pablo que resultara en vano?",
     "answer": "El orgullo que tenían por los de Acaya (2 Co. 9:3)."
   },
   {
     "id": "2-25",
     "category": "general",
-    "cue": "¿Qué hacían los corintios",
+    "cue": "¿Qué hacían",
     "question": "¿Qué hacían los corintios con aquel que llegaba a ellos, predicando a un Jesús diferente del que les habían predicado?",
     "answer": "Lo toleraban (2 Co. 11:4)."
   },
   {
     "id": "2-26",
     "category": "general",
-    "cue": "¿Qué pasaría si Pablo",
+    "cue": "¿Qué pasaría",
     "question": "¿Qué pasaría si Pablo se jactara tan confiadamente?",
     "answer": "No hablaría como quisiera el Señor sino con insensatez (2 Co. 11:17)."
   },
   {
     "id": "2-27",
     "category": "general",
-    "cue": "¿Qué ha recibido",
+    "cue": "¿Qué ha",
     "question": "¿Qué ha recibido Pablo de los judíos cinco veces?",
     "answer": "39 azotes (2 Co. 11:24)."
   },
   {
     "id": "2-28",
     "category": "general",
-    "cue": "¿Si todo el cuerpo",
+    "cue": "¿Si",
     "question": "¿Si todo el cuerpo fuese oído?",
     "answer": "¿Dónde estaría el olfato? (1 Co. 12:17)."
   },
