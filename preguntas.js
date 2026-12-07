@@ -87,7 +87,7 @@ const PREGUNTAS = [
     "id": "1-14",
     "category": "general",
     "cue": "Según las Escrituras",
-    "question": "Según las Escrituras: ¿A los cuántos días resucitó Cristo?",
+    "question": "Según las Escrituras ¿Cuándo resucitó Cristo?",
     "answer": "Al tercer día (1 Co. 15:4)."
   },
   {
